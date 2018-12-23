@@ -9,4 +9,7 @@ One second of audio contains  40X98 mel-features. You can capture your audio on 
 
 The audio recognition module detects audio events. Depending on the model this can be a hotword, command, or any other audio event. Currently, all models watch a 1-second sliding frame (40x98 mel features) with a 200ms sliding step. So 5 predictions per second are made. The recognition module returns nothing if an unknown occurrence has been detected, and an index if a known event occurred.
 
+## Audio Input format
+
+The feature extractor works on 16 bit PCM encoded signed integer data with one channel at a sample-rate of 16kHz. It expects input frames of 200ms length.
 
