@@ -13,3 +13,7 @@ The audio recognition module detects audio events. Depending on the model this c
 
 The feature extractor works on 16 bit PCM encoded signed integer data with one channel at a sample-rate of 16kHz. It expects input frames of 200ms length.
 
+## Capturing Microphone Input
+
+In Python two implementations are available. cross_record.py uses pyaudio and works for multiple platforms. record.py uses arecord and only works for Linux. This version causes less trouble with under/overflows under heavy CPU usage and should be used if possible.
+
