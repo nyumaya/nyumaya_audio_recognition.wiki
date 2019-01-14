@@ -19,3 +19,7 @@ The feature extractor works on 16 bit PCM encoded signed integer data with one c
 
 In Python two implementations are available. cross_record.py uses pyaudio and works for multiple platforms. record.py uses arecord and only works for Linux. This version causes less trouble with under/overflows under heavy CPU usage and should be used if possible.
 
+
+## Auto Platform
+
+This python module detects on which hardware the software is running. It can set the default library path if the architecture is correctly detected.
